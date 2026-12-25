@@ -28,7 +28,7 @@ def tick():
 
 
 def contact():
-    mess._show(title='Contact us', message="Please contact us on : 'mithilesh.solanke@mitaoe.ac.in' ")
+    mess._show(title='Contact us', message="Please contact us on : 'ekboteshounak98@gmail.com' ")
 
 
 
